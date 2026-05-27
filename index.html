@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>
+    Govinda Pradakshana Tracker
+  </title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <div class="main-layout">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+      <h2>
+        🕉 My Chants
+      </h2>
+
+      <textarea
+        id="chantInput"
+        placeholder="Add your chant/mantra"
+      ></textarea>
+
+      <button onclick="saveChant()">
+        Save Chant
+      </button>
+
+      <div id="chantList">
+
+      </div>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="container">
+
+      <!-- LOGIN -->
+
+      <div id="loginPage">
+
+        <h1>
+          🛕 Govinda Govinda 🛕
+        </h1>
+
+        <p class="subtitle">
+          Login with Email
+        </p>
+
+        <div class="login-box">
+
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter Email"
+          >
+
+          <button onclick="login()">
+            Login
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- APP -->
+
+      <div id="mainApp" style="display:none;">
+
+        <h1>
+          🛕 Govinda Govinda 🛕
+        </h1>
+
+        <p class="subtitle">
+          Pradakshana Tracker
+        </p>
+
+        <!-- MUSIC -->
+
+        <div class="music-controls">
+
+          <button onclick="playMusic()">
+            ▶ Play Music
+          </button>
+
+          <button onclick="pauseMusic()">
+            ⏸ Pause Music
+          </button>
+
+        </div>
+
+        <!-- TRACKER -->
+
+        <div class="input-box">
+
+          <input
+            type="number"
+            id="roundInput"
+            placeholder="Enter Total Pradakshanas"
+          >
+
+          <button onclick="startTracker()">
+            Start Tracker
+          </button>
+
+          
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats">
+
+          <div class="card">
+
+            <h3>Completed</h3>
+
+            <h2>
+
+              <span id="completed">
+                0
+              </span>
+
+              /
+
+              <span id="total">
+                0
+              </span>
+
+            </h2>
+
+          </div>
+
+          <div class="card">
+
+            <h3>Progress</h3>
+
+            <h2 id="percentage">
+              0%
+            </h2>
+
+          </div>
+
+        </div>
+
+        <!-- PROGRESS -->
+
+        <div class="progress-bar">
+
+          <div id="progressFill"></div>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <table id="trackerTable">
+
+          <thead>
+
+            <tr>
+
+              <th>Round</th>
+
+              <th>Status</th>
+
+              <th>Action</th>
+
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio
+  id="bgMusic"
+  loop
+>
+
+  <source
+    src="mantra.mp3"
+    type="audio/mpeg"
+  >
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
